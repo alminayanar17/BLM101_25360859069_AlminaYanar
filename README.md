@@ -14,9 +14,13 @@
 * **Python Sürümü:** Python 3.14.7 (Python 3 serisi ile uyumludur; ek kütüphane kurmaya gerek yoktur).
 
 ### Çalıştırma Adımları
-* **1. Depoyu İndiriniz:** GitHub deposunu bilgisayarına indirmek için terminale `git clone https://github.com/alminayanar17/BLM101_25360859069_AlminaYanar.git` komutunu yazınız.
-* **2. Klasöre Giriniz:** İndirilen proje klasörünün içine girmek için terminale `cd BLM101_25360859069_AlminaYanar` komutunu yazınız.
-* **3. Programı Çalıştırınız:** Python kodunu başlatmak için terminale `python3 main.py` komutunu yazınız.
+1. **Dosyaları Manuel İndirin:** GitHub depo sayfasında **Code > Download ZIP** seçeneğine tıklayarak proje dosyalarını bilgisayarınıza indirin ve sıkıştırılmış klasörü sağ tıklayıp **Buraya Ayıkla / Extract All** ile bir klasöre çıkarın.
+2. **Klasörü Açın:** Çıkarılan proje klasörünü açın (`main.py` dosyasının bu klasörde olduğundan emin olun).
+3. **Programı Çalıştırın:**
+   * **Editör / IDE ile:** `main.py` dosyasını VS Code, PyCharm veya IDLE gibi bir programda açıp **Run** butonuna basın.
+   * **Terminal / Komut İstemi ile:** Klasör içinde terminal veya CMD/PowerShell açıp işletim sisteminize göre şu komutu girin:
+     * **macOS / Linux:** `python3 main.py`
+     * **Windows:** `python main.py`
 
 ## Proje ve Algoritma Açıklaması
 
